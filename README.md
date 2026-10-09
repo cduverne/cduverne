@@ -1,10 +1,11 @@
 # 🎯 I’m currently working on:
 - **Non-profit management tools** to streamline operations.
-- **Developing plans for a gin and whisky distillery** in Belgium.
+- **Making NGOs administration easier** in Europe.
 
 # 🤝 I’m looking to collaborate on:
 - Any **FUN** IT project !
-- **Secure data management** in Docker environments.
+- **Valuable** AI projects (not the token-burning machines)
+- **Secure data management** in scalable environments.
 - **Financial planning** for startups and creative ventures.
 
 # 🌱 I’m currently learning:
@@ -14,7 +15,7 @@
 - Agentic AI **mambo jumbo**
 
 # 💬 Ask me about:
-- **Enterprise IT architecture** and workflows.
+- **Enterprise Architecture** and workflows.
 - **Brief therapy techniques** and their practical applications.
 - Crafting **engaging and provocative presentations**.
 
